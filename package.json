@@ -1,11 +1,11 @@
 {
-  "name": "bitrix24-mcp-server",
+  "name": "@iflow-mcp/gunnit-bitrix24-mcp-server",
   "version": "1.0.0",
   "type": "module",
   "description": "Bitrix24 MCP Server for AI Agent Integration",
   "main": "server.js",
   "bin": {
-    "bitrix24-mcp": "./build/index.js"
+    "iflow-mcp-gunnit-bitrix24-mcp-server": "./build/index.js"
   },
   "scripts": {
     "prebuild": "node -e \"const fs = require('fs'); if (!fs.existsSync('build')) fs.mkdirSync('build', {recursive: true});\"",
